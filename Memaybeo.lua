@@ -414,7 +414,8 @@ local heroList = {
     {name="TRICERATOPS", value=274},
     {name="SMOOTHIE", value=4680},
     {name="Alanqa", value=217},
-    {name="PURUSSAURUS", value=2790}, 
+    {name="PURUSSAURUS", value=2790},
+    {name="Spinosaurus", value=978}, 
 }
 
 function scriptDinoHero()
